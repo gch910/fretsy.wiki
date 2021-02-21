@@ -35,54 +35,50 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `belongsTo` `Category` association
 
 
-## `visitedRestaurants`
+## `Shops`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `userId`         | integer   | not null, foreign key |
-| `restaurantId`    | integer   | not null, foreign key|
+| `name`         | integer   | not null, foreign key |
+| `categoryId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
 - Sequelize `belongsToMany` `Users` through `visitedRestaurants`
 - Sequelize `belongsToMany` `Restaurants` through `visitedRestaurants`
 
-## `wantToVisit`
+## `Categories`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `userId`         | integer   | not null, foreign key |
-| `restaurantId`    | integer   | not null, foreign key|
+| `categoryName`         | string   | not null, foreign key |
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
 - Sequelize `belongsToMany` `Users` through `wantToVisit`
 - Sequelize `belongsToMany` `Restaurants` through `wantToVisit`
 
-## `Comments`
+## `CartItems`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `comment`          | string(280)   | not null         |
 | `userId`         | integer   | not null, foreign key |
-| `restaurantId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
 - Sequelize `belongsTo` `Users`
 - Sequelize `belongsTo` `Restaurants`
 
-## `Ratings`
+## `Purchased`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `rating`              | integer  | not null        |
 | `userId`         | integer   | not null, foreign key |
-| `restaurantId`    | integer   | not null, foreign key|
+| `productId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
