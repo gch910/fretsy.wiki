@@ -13,9 +13,9 @@ Schema for PostgresQL using Sequelize ORM
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Reviews` association
-- Sequelize `hasMany` `` association
-- Sequelize `hasMany` `Ratings` association
+- Sequelize `hasMany` `Review` association
+- Sequelize `hasOne` `cartItem` association
+
 
 ## `Products`
 
@@ -45,8 +45,7 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
-- Sequelize `belongsToMany` `Users` through `visitedRestaurants`
-- Sequelize `belongsToMany` `Restaurants` through `visitedRestaurants`
+Sequelize `belongsTo` `Category` association
 
 ## `Categories`
 
@@ -57,8 +56,7 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
-- Sequelize `belongsToMany` `Users` through `wantToVisit`
-- Sequelize `belongsToMany` `Restaurants` through `wantToVisit`
+Squelize `hasMany` `Shop` association
 
 ## `CartItems`
 
@@ -69,10 +67,10 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
-- Sequelize `belongsTo` `Users`
-- Sequelize `belongsTo` `Restaurants`
+- Sequelize `belongsTo` `User`
 
-## `Purchased`
+
+## `Purchases`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -82,8 +80,10 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
-- Sequelize `belongsTo` `Users`
-- Sequelize `belongsTo` `Restaurants`
+
+- Sequelize `belongsToMany` `Users` through `Purchase`
+- Sequelize `belongsToMany` `Products` through `Purchase`
+
 
 ## `Reviews`
 
@@ -95,6 +95,9 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
+- Sequelize `belongsToMany` `User` through `Review`
+- Sequelize `belongsToMany` `Product` through `Review`
+
 ## `favoriteShops`
 
 | column name       | data type | details                        |
@@ -104,4 +107,7 @@ Schema for PostgresQL using Sequelize ORM
 | `shopId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
+
+- Sequelize `belongsToMany` `User` through `Review`
+- Sequelize `belongsToMany` `Shop` through `Review`
 
