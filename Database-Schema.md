@@ -13,22 +13,22 @@ Schema for PostgresQL using Sequelize ORM
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Restaurants` association
-- Sequelize `hasMany` `Comments` association
+- Sequelize `hasMany` `Reviews` association
+- Sequelize `hasMany` `` association
 - Sequelize `hasMany` `Ratings` association
 
-## `Restaurants`
+## `Products`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string(100)    | not null                       |
-| `category`               | string(50)    | not null                       |
 | `description`               | string(500)    | not null                       |
-| `streetAddress`     | string(50)  | not null |
-| `city`            | string(20)  | not null |
-| `state`            | string(2)  | not null |
-| `zipCode`            | integer  | not null |
+| `price`              | int(50)  | not null |
+| `rating`            | int  | not null |
+| `amtLeft`            | int  | not null |
+| `availability`            | boolean | not null |
+| `imgLink`            | string  | not null |
 | `createdAt`          | timestamp  | not null                       |
 | `updatedAt`          | timestamp  | not null                       |
 
