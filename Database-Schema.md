@@ -11,8 +11,7 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
-- unique index on `username`
-- unique index on `email`
+
 - Sequelize `hasMany` `Review` association
 - Sequelize `hasOne` `cartItem` association
 
