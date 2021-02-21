@@ -29,7 +29,7 @@ MVP features
 ## 6. Search Bar
 
 ## 7. BONUS
-- BONUS: Search across multiple models
+- BONUS: Categories
 - BONUS: Tags *-filter*
-- BONUS: Users can filter/search for restaurants
-- BONUS: Logged in users may view recommended restaurants
+- BONUS: favorites
+- BONUS: Logged in users may view recommended products
