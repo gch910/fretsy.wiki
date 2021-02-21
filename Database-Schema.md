@@ -84,3 +84,24 @@ Schema for PostgresQL using Sequelize ORM
 
 - Sequelize `belongsTo` `Users`
 - Sequelize `belongsTo` `Restaurants`
+
+## `Reviews`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `userId`         | integer   | not null, foreign key |
+| `productId`    | integer   | not null, foreign key|
+| `createdAt`       | timestamp  | not null                  |
+| `updatedAt`       | timestamp  | not null                  |
+
+## `favoriteShops`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `userId`         | integer   | not null, foreign key |
+| `shopId`    | integer   | not null, foreign key|
+| `createdAt`       | timestamp  | not null                  |
+| `updatedAt`       | timestamp  | not null                  |
+
