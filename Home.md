@@ -1,8 +1,8 @@
-Welcome to the express-project-planning-example wiki!
 
-This example will be based off of GoodReads.
 
-favorEats, a GoodReads clone, is a social cataloging that allows you to track, rate and discover restaurants in a given area.
+This example will be based off of Etsy.
+
+Fretsy, an Etsy clone, is a website where users can buy and sell guitars, basses and other related music equipment.
 
 # [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
