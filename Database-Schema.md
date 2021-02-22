@@ -34,7 +34,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `belongsTo` `Category` association
 
 
-## `Shops`
+## `Sellers`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
