@@ -24,7 +24,6 @@ Schema for PostgresQL using Sequelize ORM
 | `name`               | string(100)    | not null                       |
 | `description`               | string(500)    | not null                       |
 | `price`              | int(50)  | not null |
-| `rating`            | int  | not null |
 | `amtLeft`            | int  | not null |
 | `availability`            | boolean | not null |
 | `imgLink`            | string  | not null |
@@ -63,6 +62,7 @@ Squelize `hasMany` `Shop` association
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `userId`         | integer   | not null, foreign key |
+| `productId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
@@ -91,6 +91,8 @@ Squelize `hasMany` `Shop` association
 | `id`              | integer   | not null, primary key          |
 | `userId`         | integer   | not null, foreign key |
 | `productId`    | integer   | not null, foreign key|
+| `rating`       | integer   | not null, foreign key|
+| `reviewBody`    | varchar   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
