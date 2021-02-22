@@ -19,7 +19,6 @@ MVP features
 - page with a collection of items available for each shop
 - rating for shop based on product ratings
 - shop photo and description
-- ability to message shop owner
 
 ## 5. Shopping Cart
 - logged in user can add items to shopping cart 
